@@ -109,6 +109,8 @@ The [Cross-Platform Frameworks](#cross-platform-frameworks) listed below all sup
 
 - [spaceandtimefdn/blitzar](https://github.com/spaceandtimefdn/blitzar) - MSM and Pedersen commitment library with CUDA and CPU backends. `GPU: CUDA` `Op: MSM` `Lang: C++, Rust`.
 
+- [zemse/snarkrs](https://github.com/zemse/snarkrs) - Groth16 prover and trusted setup tool compatible with snarkjs zkey and wtns files, with CPU, Metal, CUDA and WebGPU backends. `GPU: Multi` `Curve: BN254, BLS12-381` `Op: Groth16, MSM, NTT` `Lang: Rust`.
+
 ## Projects by Cryptographic Operation
 
 ### Multi-Scalar Multiplication (MSM)
